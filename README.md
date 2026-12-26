@@ -178,7 +178,7 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![Continuous-Time Signal](continuous\_time\_signal.png)
+![Continuous-Time Signal](continuous-time-signal.png)
 
 
 
@@ -186,11 +186,11 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![Above Nyquist Time Domain](above\_nyquist\_time.png)
+![Above Nyquist Time Domain](above-nyquist-time.png)
 
 
 
-![Above Nyquist Frequency Domain](above\_nyquist\_frequency.png)
+![Above Nyquist Frequency Domain](above-nyquist-frequency.png)
 
 
 
@@ -198,11 +198,11 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![At Nyquist Time Domain](at\_nyquist\_time.png)
+![At Nyquist Time Domain](at-nyquist-time.png)
 
 
 
-![At Nyquist Frequency Domain](at\_nyquist\_frequency.png)
+![At Nyquist Frequency Domain](at-nyquist-frequency.png)
 
 
 
@@ -210,11 +210,11 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![Below Nyquist Time Domain](below\_nyquist\_time.png)
+![Below Nyquist Time Domain](below-nyquist-time.png)
 
 
 
-![Below Nyquist Frequency Domain](below\_nyquist\_frequency.png)
+![Below Nyquist Frequency Domain](below-nyquist-frequency.png)
 
 
 
@@ -222,7 +222,7 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![Anti-Aliasing Time Comparison](anti\_aliasing\_time\_comparison.png)
+![Anti-Aliasing Time Comparison](anti-aliasing-time-comparison.png)
 
 
 
@@ -230,7 +230,7 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-![Anti-Aliasing Frequency Comparison](anti\_aliasing\_spectrum\_comparison.png)
+![Anti-Aliasing Frequency Comparison](anti-aliasing-spectrum-comparison.png)
 
 
 
@@ -256,27 +256,27 @@ The filtered signal is then sampled and reconstructed for comparison with the un
 
 
 
-- `sampling\_reconstruction.py` – Sampling and sinc reconstruction at three sampling rates.
+- `sampling-reconstruction.py` – Sampling and sinc reconstruction at three sampling rates.
 
-- `sampling\_reconstruction\_anti\_aliasing.py` – Butterworth anti-aliasing filter and reconstruction comparison.
+- `sampling-reconstruction-anti-aliasing.py` – Butterworth anti-aliasing filter and reconstruction comparison.
 
-- `continuous\_time\_signal.png` – Continuous-time signal.
+- `continuous-time-signal.png` – Continuous-time signal.
 
-- `above\_nyquist\_time.png` – Above-Nyquist time-domain comparison.
+- `above-nyquist-time.png` – Above-Nyquist time-domain comparison.
 
-- `above\_nyquist\_frequency.png` – Above-Nyquist frequency-domain comparison.
+- `above-nyquist-frequency.png` – Above-Nyquist frequency-domain comparison.
 
-- `at\_nyquist\_time.png` – Critical sampling time-domain comparison.
+- `at-nyquist-time.png` – Critical sampling time-domain comparison.
 
-- `at\_nyquist\_frequency.png` – Critical sampling frequency-domain comparison.
+- `at-nyquist-frequency.png` – Critical sampling frequency-domain comparison.
 
-- `below\_nyquist\_time.png` – Below-Nyquist time-domain comparison.
+- `below-nyquist-time.png` – Below-Nyquist time-domain comparison.
 
-- `below\_nyquist\_frequency.png` – Below-Nyquist frequency-domain comparison.
+- `below-nyquist-frequency.png` – Below-Nyquist frequency-domain comparison.
 
-- `anti\_aliasing\_time\_comparison.png` – Time-domain comparison with and without filtering.
+- `anti-aliasing-time-comparison.png` – Time-domain comparison with and without filtering.
 
-- `anti\_aliasing\_spectrum\_comparison.png` – Frequency-domain comparison with and without filtering.
+- `anti-aliasing-spectrum-comparison.png` – Frequency-domain comparison with and without filtering.
 
 
 
@@ -310,7 +310,7 @@ Run the sampling and reconstruction program:
 
 
 
-`python sampling\_reconstruction.py`
+`python sampling-reconstruction.py`
 
 
 
@@ -318,7 +318,7 @@ Run the anti-aliasing program:
 
 
 
-`python sampling\_reconstruction\_anti\_aliasing.py`
+`python sampling-reconstruction-anti-aliasing.py`
 
 
 
@@ -330,7 +330,7 @@ The continuous-time signal is represented numerically using a high-resolution sa
 
 
 
-The anti-aliasing demonstration uses integer-step downsampling to approximate the target sampling rate. Accurate arbitrary-rate resampling can be implemented using `scipy.signal.resample\_poly()`.
+The anti-aliasing demonstration uses integer-step downsampling to approximate the target sampling rate. Accurate arbitrary-rate resampling can be implemented using `scipy.signal.resample-poly()`.
 
 
 
